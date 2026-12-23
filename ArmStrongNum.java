@@ -6,18 +6,18 @@ public class ArmStrongNum {
 
 	public static void main(String[] args) {
 
-		Scanner sc = new Scanner(System.in) 
-			System.out.println("Enter a number : ");
-			int num = sc.nextInt();
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter a number : ");
+		int num = sc.nextInt();
+		
+		boolean isArmstrong = isArmStrong(num);
 			
-			boolean isArmstrong = isArmStrong(num);
-			
-			if(isArmstrong) {
-				System.out.println(num + " is an ArmStrong Number");
-			}else {
-				System.out.println(num + " is not an ArmStrong Number");
-			}
-			sc.close();
+		if(isArmstrong) {
+			System.out.println(num + " is an ArmStrong Number");
+		}else {
+			System.out.println(num + " is not an ArmStrong Number");
+		}
+		sc.close();
 	}
 
 	private static boolean isArmStrong(int num) {
