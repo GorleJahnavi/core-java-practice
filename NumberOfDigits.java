@@ -5,7 +5,7 @@ import java.util.Scanner;
 public class NumberOfDigits {
 
 	public static void main(String[] args) {
-		try (Scanner sc = new Scanner(System.in)) {
+----		try (Scanner sc = new Scanner(System.in)) {
 			System.out.println("Enter a Number : ");
 			int num = sc.nextInt();
 			
