@@ -22,7 +22,7 @@ public class Palindrome {
 		}else {
 			System.out.println(original +" is not a palindrome");
 		}
-	
+		sc.close();
 	}
 
 }
