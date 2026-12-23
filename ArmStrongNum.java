@@ -6,7 +6,7 @@ public class ArmStrongNum {
 
 	public static void main(String[] args) {
 
-		try (Scanner sc = new Scanner(System.in)) {
+		Scanner sc = new Scanner(System.in) 
 			System.out.println("Enter a number : ");
 			int num = sc.nextInt();
 			
@@ -17,7 +17,7 @@ public class ArmStrongNum {
 			}else {
 				System.out.println(num + " is not an ArmStrong Number");
 			}
-		}
+			sc.close();
 	}
 
 	private static boolean isArmStrong(int num) {
