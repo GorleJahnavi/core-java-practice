@@ -27,6 +27,7 @@ public class PrimeNumbers {
 				}
 			}
 		}
+		sc.close();
 	}
 
 }
