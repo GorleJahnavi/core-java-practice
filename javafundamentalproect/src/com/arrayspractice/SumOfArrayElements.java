@@ -1,4 +1,4 @@
-package arrayspractice;
+package com.arrayspractice;
 
 public class SumOfArrayElements {
 
